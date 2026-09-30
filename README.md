@@ -35,6 +35,7 @@ Attended documents describe the "Final Version V5" as "V3.3 M44", based on exper
 The current Version is the final one waiting to be build-up: V5.
 I made a lot of changes and enhancements and transfered these features as well to the myT41-Controller.
 
+All PCB created with KiCad 10.0.6
 
 myT40-PLC      Requirements for my new PLC
 ------------------------------------------

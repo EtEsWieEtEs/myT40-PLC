@@ -1,4 +1,4 @@
-KiCad 9.0.7
+KiCad 10.0.6
 
 myT40-PLC Rev3.3 M44 V5 PFS
 
