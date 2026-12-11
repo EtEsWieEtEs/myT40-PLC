@@ -75,6 +75,7 @@ The new controller should
 31. Buttons for Teensy 4.0 boot/program and on/off (V5),
 32. OTA option (V5).
 33. F-RAM SPI Option based on SOIC-8
+34. RX1/TX1 accessible for debug-out
 	
 	
 
@@ -83,10 +84,10 @@ Current developement
 <img src="myT40-PLC/Prototype_V4/myT40-PLC_M40_composed.png" style="display: block; margin: auto;" />
 Picture: Prototype V4 below, original defective pcb at top
 
+The Prototype 4 (V4) is working successfully with a 4-layer PCB.
 
-Now that the Prototype 4 (V4) is working successfully with a 4-layer PCB, I have added an external watchdog and a delay into Version 5.
 
-V5 offers optionally the use of OTA via one of the two serial interfaces instead of a second CAN bus.
+V5 offers optionally the use of OTA via one of the two serial interfaces instead of a second CAN bus and I have added an external watchdog and a delay.
 
 Furthermore I think F-RAM is a good alternative for often changed written data to be stored permantly. So V5 provides a place for SOIC-8 alterntive to EEPROM in DIL-8.
 
