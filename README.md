@@ -1,4 +1,4 @@
-# myT40-PLC  (SPS) based on Teensy 4.0 (Version-5)
+# myT40-PLC  (SPS) based on Teensy 4.0 Version-5 Final
 Hardware for PLC based on Teensy 4.0, covering all my needs. I have to replace my 30 years old PS4-141-MM1 from "Klöcker Moeller", reusing the original case of this model PS4-141-MM1.
 
 <img src="myT40-PLC_V3.jpg" style="display: block; margin: auto;" />
@@ -35,7 +35,7 @@ Attended documents describe the "Final Version V5" as "V3.3 M44", based on exper
 The current Version is the final one waiting to be build-up: V5.
 I made a lot of changes and enhancements and transfered these features as well to the myT41-Controller.
 
-All PCB created with KiCad 10.0.6
+All PCB created with KiCad 10.0.8
 
 myT40-PLC      Requirements for my new PLC
 ------------------------------------------
